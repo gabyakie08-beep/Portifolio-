@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio 2026 | Future Tech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <canvas id="particles"></canvas>
+
+    <main class="container">
+        <!-- Profile Section -->
+        <section id="profile" class="glass-card fade-in">
+            <div class="profile-header">
+                <div class="avatar-container">
+                    <img id="profile-img" src="assets/profile_avatar.png" alt="Profile Picture">
+                    <div class="avatar-overlay">
+                        <button id="change-photo-btn">Edit Photo</button>
+                        <input type="file" id="image-upload" accept="image/*" hidden>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h1 id="user-name" class="fancy-font" contenteditable="true" spellcheck="false"
+                        data-placeholder="[YOUR NAME]">[YOUR NAME]</h1>
+                    <p id="user-grade" contenteditable="true" spellcheck="false" data-placeholder="[YOUR GRADE]">[YOUR
+                        GRADE]</p>
+                    <div class="status-badge">
+                        <span class="pulse"></span> Active Researcher
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exercises Section -->
+        <section id="exercises">
+            <h2 class="section-title fancy-font">Algorithm Logs & Computations</h2>
+            <div class="grid">
+                <!-- Fibonacci Card -->
+                <div class="glass-card exercise-card">
+                    <div class="card-content">
+                        <div class="card-icon-styled icon-teal"><i data-lucide="binary"></i></div>
+                        <div class="card-header-simple">
+                            <h3>Fibonacci Analysis</h3>
+                            <span class="tag">Computational Math</span>
+                        </div>
+                        <p>Simulating growth patterns through the Fibonacci algorithm.</p>
+
+                        <div class="input-group">
+                            <input type="number" id="fib-n" placeholder="Terms (n)" min="1" max="100">
+                            <button id="run-fib" class="science-btn">Run Analysis</button>
+                        </div>
+
+                        <div id="fib-output" class="result-area">
+                            <span class="placeholder">Awaiting input...</span>
+                        </div>
+
+                        <div class="code-toggle">
+                            <button id="show-code-btn" class="text-btn">View Algorithm Source</button>
+                        </div>
+
+                        <div id="source-code" class="code-block hidden">
+                            <pre><code>def fibonacci(n):
+    sequence = [0, 1]
+    while len(sequence) < n:
+        next_val = sequence[-1] + sequence[-2]
+        sequence.append(next_val)
+    return sequence[:n]</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder 1 -->
+                <div class="glass-card exercise-card locked">
+                    <div class="card-content">
+                        <div class="card-icon-styled icon-blue"><i data-lucide="save"></i></div>
+                        <h3>Data Structures</h3>
+                        <p>Incoming research: Implementation of Pythonic lists and dicts.</p>
+                    </div>
+                </div>
+
+                <!-- Placeholder 2 -->
+                <div class="glass-card exercise-card locked">
+                    <div class="card-content">
+                        <div class="card-icon-styled icon-grey"><i data-lucide="terminal"></i></div>
+                        <h3>Logic Gates</h3>
+                        <p>Future exploration: Simulating binary operations in code.</p>
+                    </div>
+                </div>
+
+                <!-- Placeholder 3 -->
+                <div class="glass-card exercise-card locked">
+                    <div class="card-content">
+                        <div class="card-icon-styled icon-pink"><i data-lucide="brain-circuit"></i></div>
+                        <h3>Neural Mapping</h3>
+                        <p>Pending experiment: Basic AI and decision tree logic.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="fade-in">
+        <p>&copy; 2026 - Built with Neon & Logic</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
